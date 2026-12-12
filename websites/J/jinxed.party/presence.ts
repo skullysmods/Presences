@@ -7,7 +7,7 @@ const presence = new Presence({
 const browsingTimestamp = Math.floor(Date.now() / 1000)
 
 enum ActivityAssets {
-  Logo = 'https://i.imgur.com/VVkkC8Z.png',
+  Logo = 'https://cdn.rcd.gg/PreMiD/websites/J/jinxed.party/assets/logo.png',
 }
 
 const AVAILABLE_MODES = [

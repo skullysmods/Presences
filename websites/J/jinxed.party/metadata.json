@@ -11,9 +11,9 @@
   },
   "url": "jinxed.party",
   "regExp": "^https?[:][/][/]([a-z0-9-]+[.])*jinxed[.]party[/]",
-  "version": "1.0.0",
-  "logo": "https://i.imgur.com/VVkkC8Z.png",
-  "thumbnail": "https://i.imgur.com/00Q2GWy.png",
+  "version": "1.0.1",
+  "logo": "https://cdn.rcd.gg/PreMiD/websites/J/jinxed.party/assets/logo.png",
+  "thumbnail": "https://cdn.rcd.gg/PreMiD/websites/J/jinxed.party/assets/thumbnail.png",
   "color": "#8b5cf6",
   "category": "games",
   "tags": [
